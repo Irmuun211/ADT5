@@ -22,7 +22,7 @@ def Traverse():
     CurrentPointer = FirstNode
     while CurrentPointer != -1:
         print(LinkedList[CurrentPointer][0], end=" ")
-    CurrentPointer = LinkedList[CurrentPointer][1]
+        CurrentPointer = LinkedList[CurrentPointer][1]
     print()
 
 
