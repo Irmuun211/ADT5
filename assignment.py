@@ -19,11 +19,12 @@ def IsFull():
 # Exercise 2
 def Traverse():
     global LinkedList, FirstNode
+    lst = []
     CurrentPointer = FirstNode
     while CurrentPointer != -1:
-        print(LinkedList[CurrentPointer][0], end=" ")
+        lst.append(LinkedList[CurrentPointer][0])
         CurrentPointer = LinkedList[CurrentPointer][1]
-    print()
+    return
 
 
 # Exercise 3
@@ -43,6 +44,7 @@ def CountNodes():
     CurrentPointer = FirstNode
     while CurrentPointer != -1:
         s += 1
+        CurrentPointer = LinkedList[CurrentPointer][1]
     return s
 
 
