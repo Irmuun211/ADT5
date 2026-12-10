@@ -24,7 +24,7 @@ def Traverse():
     while CurrentPointer != -1:
         lst.append(LinkedList[CurrentPointer][0])
         CurrentPointer = LinkedList[CurrentPointer][1]
-    return
+    return lst
 
 
 # Exercise 3
